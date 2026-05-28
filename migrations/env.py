@@ -12,6 +12,9 @@ from app.models.base import Base
 from app.models.role import Role  # noqa: F401
 from app.models.user import User  # noqa: F401
 from app.models.token import RefreshToken  # noqa: F401
+from app.models.content import Subject, Topic, Lesson, Question  # noqa: F401
+from app.models.progress import UserLessonProgress, QuizAttempt, ShortAnswerReview  # noqa: F401
+from app.models.gamification import XPTransaction, WeeklyGoal  # noqa: F401
 
 config = context.config
 
