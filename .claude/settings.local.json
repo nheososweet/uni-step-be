@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:PGPASSWORD=\"123456\"; & \"C:\\\\Program Files\\\\PostgreSQL\\\\17\\\\bin\\\\createdb.exe\" -U postgres \"fastapi_template\" 2>&1; Write-Output \"exit: $LASTEXITCODE\")"
+    ]
+  }
+}
